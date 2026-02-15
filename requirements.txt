@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+ollama
+
+#to run:
+#pip install -r requirements.txt

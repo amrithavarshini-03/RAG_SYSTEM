@@ -1,0 +1,32 @@
+TECHNICAL DOCUMENTATION SUPPORT
+
+Authentication Flow - Version 2.0:
+To implement authentication:
+1. Call the /auth/login API endpoint using POST method.
+2. Pass user credentials in JSON format.
+3. On successful login, a JWT token is generated.
+4. The token must be included in the Authorization header as Bearer token.
+5. Tokens expire after 30 minutes.
+6. Use /auth/refresh endpoint to generate a new token.
+
+Database Connection Setup:
+The system uses PostgreSQL as the primary database.
+Connection string format:
+postgresql://username:password@host:port/database_name
+Connection pooling is handled via SQLAlchemy.
+
+Error Handling:
+All API errors return standard HTTP status codes.
+400 – Bad Request
+401 – Unauthorized
+403 – Forbidden
+500 – Internal Server Error
+
+Deployment Guidelines:
+The application is containerized using Docker.
+Run docker build to create image.
+Run docker-compose up to start services.
+
+Logging Framework:
+Application logs are stored in /var/logs/app.
+Log levels include INFO, WARNING, ERROR, DEBUG.

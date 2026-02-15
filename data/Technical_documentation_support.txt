@@ -1,0 +1,21 @@
+LEGAL AND COMPLIANCE DOCUMENT
+
+Force Majeure Clause:
+Either party may terminate this agreement due to events beyond reasonable control, including natural disasters, war, or government restrictions.
+A written notice of 30 days must be provided before termination.
+
+Termination Clause:
+The agreement may be terminated by either party with a 60-day written notice.
+Immediate termination is allowed in case of breach of contract.
+
+Confidentiality Clause:
+All confidential information must be protected.
+Disclosure of sensitive information to third parties is strictly prohibited without prior written consent.
+
+Data Protection Policy:
+All user data must comply with applicable data protection laws.
+Personal data must be encrypted during transmission and storage.
+
+Dispute Resolution:
+Any disputes arising from this agreement shall be resolved through arbitration.
+Jurisdiction will be governed by local commercial laws.
